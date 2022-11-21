@@ -8,6 +8,14 @@
   <license>TODO: License declaration</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>tiago_description</depend>
+  <depend>pmb2_description</depend>
+  <depend>hey5_description</depend>
+  <depend>pal_gripper_description</depend>
+  <depend>launch_pal</depend>
+  <depend>pmb2_robot</depend>
+  <depend>tiago_controller_configuration</depend>
+  <!-- <depend>tiago_bringup</depend> -->
 
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
